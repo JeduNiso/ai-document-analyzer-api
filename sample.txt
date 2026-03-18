@@ -1,0 +1,7 @@
+System Architecture Overview
+
+The system is built using a microservices architecture. The backend services are developed in Python using FastAPI, while the frontend is built with React.
+
+A Redis queue is used for handling asynchronous background jobs, improving performance and scalability. PostgreSQL is used as the primary database.
+
+The application integrates with external AI services to provide document analysis and natural language processing capabilities.
